@@ -1,0 +1,18 @@
+{
+  "temperature_k": 2.725,
+  "redshift": 1089,
+  "patches": [
+    {
+      "name": "cold-spot",
+      "temp_k": 2.72462
+    },
+    {
+      "name": "dipole-apex",
+      "temp_k": 2.7284
+    },
+    {
+      "name": "equatorial-band",
+      "temp_k": 2.72502
+    }
+  ]
+}
